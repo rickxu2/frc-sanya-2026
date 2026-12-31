@@ -12,7 +12,8 @@
       "districtCode": null,
       "schoolName": "The High School Affiliated to Renmin University of China",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 5515,
@@ -26,7 +27,8 @@
       "districtCode": null,
       "schoolName": "High School affiliated to Shanghai Jiao Tong University & China Urban Youth Robotic Alliance & Shenzhen DADALELE Culture Communication Co., LTD",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 5516,
@@ -40,7 +42,8 @@
       "districtCode": null,
       "schoolName": "Shenzhen(Nanshan)Concord College of Sino-Canada",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 5823,
@@ -54,7 +57,8 @@
       "districtCode": null,
       "schoolName": "21st Century Learning Center",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 5849,
@@ -68,7 +72,8 @@
       "districtCode": null,
       "schoolName": "Inbox robotics club",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6353,
@@ -82,7 +87,8 @@
       "districtCode": null,
       "schoolName": "No.2 High School of East China Normal University",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6394,
@@ -96,7 +102,8 @@
       "districtCode": null,
       "schoolName": "Family/Community",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6399,
@@ -110,7 +117,8 @@
       "districtCode": null,
       "schoolName": "济南外国语",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6433,
@@ -124,7 +132,8 @@
       "districtCode": null,
       "schoolName": "Hangzhou #4 High School",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6487,
@@ -138,7 +147,8 @@
       "districtCode": null,
       "schoolName": "Shanghai Foreign Language School Affiliated To SISU",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6494,
@@ -152,7 +162,8 @@
       "districtCode": null,
       "schoolName": "Shanghai Jianping High School",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6706,
@@ -166,7 +177,8 @@
       "districtCode": null,
       "schoolName": "Shenzhen Senior High School",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6766,
@@ -180,7 +192,8 @@
       "districtCode": null,
       "schoolName": "Atom robot education",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6907,
@@ -194,7 +207,8 @@
       "districtCode": null,
       "schoolName": "High School Affiliated to Fudan University",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6940,
@@ -208,7 +222,8 @@
       "districtCode": null,
       "schoolName": "No.2 High School of East China Normal University, Minhang Zizhu",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 6941,
@@ -222,7 +237,8 @@
       "districtCode": null,
       "schoolName": "Shanghai Pinghe School",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 7002,
@@ -236,7 +252,8 @@
       "districtCode": null,
       "schoolName": "太原市十二中学校 & 山西省青少年机器人教育协会 & Shanxi youth robotics education asociation",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 8011,
@@ -250,7 +267,8 @@
       "districtCode": null,
       "schoolName": "Family/Community",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 8015,
@@ -264,7 +282,8 @@
       "districtCode": null,
       "schoolName": "Shanghai Qibao Dwight High School",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 8214,
@@ -278,7 +297,8 @@
       "districtCode": null,
       "schoolName": "Family/Community",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 8810,
@@ -292,7 +312,8 @@
       "districtCode": null,
       "schoolName": "Suzhou Foreign Language School",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 9597,
@@ -306,7 +327,8 @@
       "districtCode": null,
       "schoolName": "Family/Community",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 9635,
@@ -320,7 +342,8 @@
       "districtCode": null,
       "schoolName": "Minxin Hong Kong School (Guangzhou Nansha)",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 9991,
@@ -334,7 +357,8 @@
       "districtCode": null,
       "schoolName": null,
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 9992,
@@ -348,7 +372,8 @@
       "districtCode": null,
       "schoolName": null,
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 9994,
@@ -362,7 +387,8 @@
       "districtCode": null,
       "schoolName": null,
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 9995,
@@ -376,7 +402,8 @@
       "districtCode": null,
       "schoolName": null,
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 9996,
@@ -390,7 +417,8 @@
       "districtCode": null,
       "schoolName": null,
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 9997,
@@ -404,7 +432,8 @@
       "districtCode": null,
       "schoolName": null,
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 9999,
@@ -418,7 +447,8 @@
       "districtCode": null,
       "schoolName": null,
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 10000,
@@ -432,7 +462,8 @@
       "districtCode": null,
       "schoolName": "Rhinoceros Technology",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 10016,
@@ -446,7 +477,8 @@
       "districtCode": null,
       "schoolName": "Shanghai Chuansha High School",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 10120,
@@ -460,7 +492,8 @@
       "districtCode": null,
       "schoolName": "Shanghai United International School，Wanyuan Campus",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 10479,
@@ -474,7 +507,8 @@
       "districtCode": null,
       "schoolName": "YK Pao School",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 10541,
@@ -488,7 +522,8 @@
       "districtCode": null,
       "schoolName": "Family/Community",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 10711,
@@ -502,7 +537,8 @@
       "districtCode": null,
       "schoolName": "Family/Community",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 11019,
@@ -516,7 +552,8 @@
       "districtCode": null,
       "schoolName": "Family/Community",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 11118,
@@ -530,7 +567,8 @@
       "districtCode": null,
       "schoolName": "Suzhou International Academy",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 11256,
@@ -544,7 +582,8 @@
       "districtCode": null,
       "schoolName": "Qingdao Academy",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 11328,
@@ -558,7 +597,8 @@
       "districtCode": null,
       "schoolName": "SENDELTA INTERNATIONAL ACADEMY SHENZHEN",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     },
     {
       "teamNumber": 11352,
@@ -572,7 +612,8 @@
       "districtCode": null,
       "schoolName": "Family/Community",
       "website": "",
-      "homeCMP": null
+      "homeCMP": null,
+      "homeDistrictCmpCode": null
     }
   ],
   "teamCountTotal": 41,
